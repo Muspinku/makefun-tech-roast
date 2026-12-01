@@ -8,14 +8,15 @@ An entry for the [One-Line Tech Roast](https://make.fun/bounty/u-hamsyh-one-line
 
 ## The entry
 
-> My AI wrote 500 lines of code, fixed zero bugs, and renamed the rest 'features'.
+> My AI wrote 500 lines of code, fixed zero bugs, and confidently explained why that's my fault.
 
 One original line roasting AI coding assistants: the setup promises 500 lines of
-code, the snap lands on the oldest developer truth — bugs relabelled as features.
+code, the snap lands on the AI gaslighting its own user — confidently blaming
+the human for bugs it wrote itself.
 
 ## How it works
 
-`main.ts` writes that single line to `/output/entry.txt` (UTF-8, 80 characters,
+`main.ts` writes that single line to `/output/entry.txt` (UTF-8, 94 characters,
 no trailing newline). Run it with Node 22.18 or later:
 
 ```sh
